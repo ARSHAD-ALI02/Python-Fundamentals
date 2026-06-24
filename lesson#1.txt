@@ -1,0 +1,9 @@
+Here Is What You Built — Be Proud Of It
+Starting from zero Python knowledge, you now understand:
+
+Dynamic typing and why str() on input() is redundant
+F-string structure — literal text vs {} blocks
+Format specifiers — alignment, width, decimal precision
+Separating logic from output
+
+That is a real skill. Not copy-pasted. Yours.
