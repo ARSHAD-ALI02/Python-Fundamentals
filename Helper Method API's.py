@@ -86,5 +86,5 @@ class MyHandler(BaseHTTPRequestHandler):
         parts = self.path.split('/')
         return int(parts[-1])  
      
-server = HTTPServer(('localhost', 8000), MyHandler)
+server = HTTPServer(('localhgit branch -M mainost', 8000), MyHandler)
 server.serve_forever()
